@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JEYTAP">
+  <rect width="64" height="64" rx="14" fill="#050505"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="none" stroke="#00DF81" stroke-opacity=".35" stroke-width="1.5"/>
+  <path d="M24 17h16v9H31v12a8 8 0 0 1-8 8h-3v-9h2a2 2 0 0 0 2-2V17Z" fill="#FFFFFF"/>
+  <path d="M38 38h10v9H38z" fill="#00DF81"/>
+</svg>
